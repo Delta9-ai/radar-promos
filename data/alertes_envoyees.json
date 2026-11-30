@@ -483,6 +483,10 @@
   "prix": 45.6,
   "ts": 1795979178
  },
+ "deal:3475121": {
+  "prix": 675.3,
+  "ts": 1796034444
+ },
  "lego:75323": {
   "prix": 119.0,
   "ts": 1795472125
@@ -680,8 +684,8 @@
   "ts": 1795361844
  },
  "lego:75446": {
-  "prix": 67.96,
-  "ts": 1795752490
+  "prix": 74.99,
+  "ts": 1796034444
  },
  "lego:75447": {
   "prix": 99.99,
@@ -1054,6 +1058,10 @@
  "offre:Ninja Creami:SharkNinja:211.19": {
   "prix": 211.19,
   "ts": 1795819040
+ },
+ "offre:PS5 (avec lecteur):Amazon:675.3": {
+  "prix": 675.3,
+  "ts": 1796034444
  },
  "offre:Robot aspirateur Roborock:Amazon:149.0": {
   "prix": 149.0,
