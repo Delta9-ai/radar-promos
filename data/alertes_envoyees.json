@@ -523,6 +523,14 @@
   "prix": 54.99,
   "ts": 1796592087
  },
+ "deal:3479967": {
+  "prix": 199.0,
+  "ts": 1796698425
+ },
+ "deal:3479994": {
+  "prix": 349.0,
+  "ts": 1796698425
+ },
  "deal:3480072": {
   "prix": 799.0,
   "ts": 1796648252
@@ -644,8 +652,8 @@
   "ts": 1795752491
  },
  "lego:75417": {
-  "prix": 132.75,
-  "ts": 1796372844
+  "prix": 133.92,
+  "ts": 1796698424
  },
  "lego:75419": {
   "prix": 898.99,
@@ -661,7 +669,7 @@
  },
  "lego:75422": {
   "prix": 39.99,
-  "ts": 1796404817
+  "ts": 1796698424
  },
  "lego:75423": {
   "prix": 62.99,
@@ -765,7 +773,7 @@
  },
  "lego:75453": {
   "prix": 139.99,
-  "ts": 1796372846
+  "ts": 1796698424
  },
  "lego:75454": {
   "prix": 111.99,
@@ -1151,6 +1159,10 @@
   "prix": 169.99,
   "ts": 1794433866
  },
+ "offre:Robot aspirateur Roborock:Amazon:199.0": {
+  "prix": 199.0,
+  "ts": 1796698425
+ },
  "offre:Robot aspirateur Roborock:Amazon:229.0": {
   "prix": 229.0,
   "ts": 1794509298
@@ -1158,6 +1170,10 @@
  "offre:Robot aspirateur Roborock:Amazon:299.99": {
   "prix": 299.99,
   "ts": 1796648251
+ },
+ "offre:Robot aspirateur Roborock:Amazon:349.0": {
+  "prix": 349.0,
+  "ts": 1796698425
  },
  "offre:Robot aspirateur Roborock:Amazon:360.99": {
   "prix": 360.99,
