@@ -583,6 +583,18 @@
   "prix": 210.54,
   "ts": 1797043667
  },
+ "deal:3484397": {
+  "prix": 54.99,
+  "ts": 1797145475
+ },
+ "deal:3484538": {
+  "prix": 159.0,
+  "ts": 1797145472
+ },
+ "deal:3484697": {
+  "prix": 114.39,
+  "ts": 1797145471
+ },
  "lego:40806": {
   "prix": 38.24,
   "ts": 1796738800
@@ -641,7 +653,7 @@
  },
  "lego:75398": {
   "prix": 97.99,
-  "ts": 1796738802
+  "ts": 1797145474
  },
  "lego:75399": {
   "prix": 39.74,
@@ -733,7 +745,7 @@
  },
  "lego:75423": {
   "prix": 62.99,
-  "ts": 1796872229
+  "ts": 1797145473
  },
  "lego:75424": {
   "prix": 32.04,
@@ -749,7 +761,7 @@
  },
  "lego:75427": {
   "prix": 106.99,
-  "ts": 1796872228
+  "ts": 1797145472
  },
  "lego:75431": {
   "prix": 22.19,
@@ -812,8 +824,8 @@
   "ts": 1796872230
  },
  "lego:75447": {
-  "prix": 95.49,
-  "ts": 1796777215
+  "prix": 99.99,
+  "ts": 1797145474
  },
  "lego:75448": {
   "prix": 8.5,
@@ -850,6 +862,10 @@
  "lego:75459": {
   "prix": 99.99,
   "ts": 1796209900
+ },
+ "lego:75476": {
+  "prix": 21.13,
+  "ts": 1797145473
  },
  "offre:AirPods Pro:Carrefour:159.0": {
   "prix": 159.0,
@@ -1083,6 +1099,10 @@
   "prix": 54.99,
   "ts": 1794770555
  },
+ "offre:Manette DualSense PS5:PlayStation Store:54.99": {
+  "prix": 54.99,
+  "ts": 1797145475
+ },
  "offre:Manette DualSense PS5:PlayStation Store:59.99": {
   "prix": 59.99,
   "ts": 1794886837
@@ -1219,6 +1239,10 @@
   "prix": 159.99,
   "ts": 1795662766
  },
+ "offre:Ninja Creami:SharkNinja:114.39": {
+  "prix": 114.39,
+  "ts": 1797145471
+ },
  "offre:Ninja Creami:SharkNinja:199.0": {
   "prix": 199.0,
   "ts": 1795900611
@@ -1302,6 +1326,10 @@
  "offre:Robot aspirateur Roborock:Cdiscount:139.0": {
   "prix": 139.0,
   "ts": 1795164095
+ },
+ "offre:Robot aspirateur Roborock:Cdiscount:159.0": {
+  "prix": 159.0,
+  "ts": 1797145472
  },
  "offre:Robot aspirateur Roborock:Cdiscount:274.0": {
   "prix": 274.0,
