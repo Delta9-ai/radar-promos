@@ -631,6 +631,10 @@
   "prix": 44.99,
   "ts": 1797433057
  },
+ "deal:3487652": {
+  "prix": 107.89,
+  "ts": 1797499767
+ },
  "deal:3487684": {
   "prix": 44.99,
   "ts": 1797476033
@@ -922,6 +926,10 @@
  "lego:75476": {
   "prix": 21.13,
   "ts": 1797433056
+ },
+ "offre:Air fryer Ninja:SharkNinja:107.89": {
+  "prix": 107.89,
+  "ts": 1797499767
  },
  "offre:Air fryer Ninja:SharkNinja:99.59": {
   "prix": 99.59,
