@@ -667,6 +667,10 @@
   "prix": 34.99,
   "ts": 1797868871
  },
+ "deal:3491002": {
+  "prix": 169.0,
+  "ts": 1797911373
+ },
  "lego:40806": {
   "prix": 38.24,
   "ts": 1796738800
@@ -1478,6 +1482,10 @@
  "offre:Robot aspirateur Roborock:Cdiscount:159.0": {
   "prix": 159.0,
   "ts": 1797145472
+ },
+ "offre:Robot aspirateur Roborock:Cdiscount:169.0": {
+  "prix": 169.0,
+  "ts": 1797911373
  },
  "offre:Robot aspirateur Roborock:Cdiscount:274.0": {
   "prix": 274.0,
