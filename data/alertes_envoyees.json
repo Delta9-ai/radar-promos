@@ -683,6 +683,10 @@
   "prix": 99.99,
   "ts": 1798021785
  },
+ "deal:3493398": {
+  "prix": 39.66,
+  "ts": 1798313946
+ },
  "lego:40806": {
   "prix": 38.24,
   "ts": 1796738800
@@ -1254,6 +1258,10 @@
  "offre:Manette Xbox:Alibaba:55.1": {
   "prix": 55.1,
   "ts": 1794528147
+ },
+ "offre:Manette Xbox:Amazon.es:39.66": {
+  "prix": 39.66,
+  "ts": 1798313946
  },
  "offre:Manette Xbox:Amazon:140.59": {
   "prix": 140.59,
