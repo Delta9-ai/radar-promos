@@ -687,6 +687,18 @@
   "prix": 39.66,
   "ts": 1798313946
  },
+ "deal:3494148": {
+  "prix": 379.99,
+  "ts": 1798485171
+ },
+ "deal:3494269": {
+  "prix": 479.99,
+  "ts": 1798485171
+ },
+ "deal:3494557": {
+  "prix": 54.99,
+  "ts": 1798485173
+ },
  "lego:40806": {
   "prix": 38.24,
   "ts": 1796738800
@@ -801,7 +813,7 @@
  },
  "lego:75412": {
   "prix": 13.99,
-  "ts": 1798217314
+  "ts": 1798485171
  },
  "lego:75413": {
   "prix": 99.99,
@@ -828,8 +840,8 @@
   "ts": 1797043668
  },
  "lego:75419": {
-  "prix": 879.99,
-  "ts": 1798190716
+  "prix": 889.99,
+  "ts": 1798485172
  },
  "lego:75420": {
   "prix": 21.99,
@@ -1403,6 +1415,10 @@
   "prix": 16.99,
   "ts": 1795291266
  },
+ "offre:Manette Xbox:PcComponentes:54.99": {
+  "prix": 54.99,
+  "ts": 1798485173
+ },
  "offre:Marshall (enceintes):Cdiscount:324.0": {
   "prix": 324.0,
   "ts": 1795114952
@@ -1467,13 +1483,17 @@
   "prix": 360.99,
   "ts": 1796818002
  },
+ "offre:Robot aspirateur Roborock:Amazon:379.99": {
+  "prix": 379.99,
+  "ts": 1798485171
+ },
  "offre:Robot aspirateur Roborock:Amazon:455.99": {
   "prix": 455.99,
   "ts": 1795382383
  },
  "offre:Robot aspirateur Roborock:Amazon:479.99": {
   "prix": 479.99,
-  "ts": 1794668986
+  "ts": 1798485171
  },
  "offre:Robot aspirateur Roborock:Amazon:499.99": {
   "prix": 499.99,
