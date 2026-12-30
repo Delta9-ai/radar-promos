@@ -695,6 +695,10 @@
   "prix": 479.99,
   "ts": 1798485171
  },
+ "deal:3494405": {
+  "prix": 51.9,
+  "ts": 1798629655
+ },
  "deal:3494557": {
   "prix": 54.99,
   "ts": 1798485173
@@ -706,6 +710,10 @@
  "deal:3494861": {
   "prix": 16.99,
   "ts": 1798566764
+ },
+ "deal:3495597": {
+  "prix": 112.49,
+  "ts": 1798629655
  },
  "lego:40806": {
   "prix": 38.24,
@@ -1006,6 +1014,10 @@
  "offre:Air fryer Ninja:SharkNinja:107.89": {
   "prix": 107.89,
   "ts": 1797499767
+ },
+ "offre:Air fryer Ninja:SharkNinja:112.49": {
+  "prix": 112.49,
+  "ts": 1798629655
  },
  "offre:Air fryer Ninja:SharkNinja:99.59": {
   "prix": 99.59,
@@ -1329,7 +1341,7 @@
  },
  "offre:Manette Xbox:Amazon:51.9": {
   "prix": 51.9,
-  "ts": 1794605343
+  "ts": 1798629655
  },
  "offre:Manette Xbox:Amazon:52.07": {
   "prix": 52.07,
