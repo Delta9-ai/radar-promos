@@ -731,6 +731,10 @@
   "prix": 69.26,
   "ts": 1798675722
  },
+ "deal:3496790": {
+  "prix": 54.54,
+  "ts": 1798797135
+ },
  "lego:40806": {
   "prix": 38.24,
   "ts": 1796738800
@@ -981,7 +985,7 @@
  },
  "lego:75447": {
   "prix": 99.99,
-  "ts": 1798511349
+  "ts": 1798797134
  },
  "lego:75448": {
   "prix": 8.5,
@@ -1289,7 +1293,7 @@
  },
  "offre:Manette DualSense PS5:PcComponentes:54.54": {
   "prix": 54.54,
-  "ts": 1795639109
+  "ts": 1798797135
  },
  "offre:Manette DualSense PS5:PcComponentes:59.49": {
   "prix": 59.49,
